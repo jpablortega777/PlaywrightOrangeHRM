@@ -1,0 +1,10 @@
+userName: juanortega_6u2EWS
+accessKey: pqWaCwMy1dA4sED2R3s5
+browsers:
+  - browser: chrome
+    os: Windows
+    osVersion: 11
+    browserVersion: latest
+browserstackLocal: false
+projectName: OrangeHRM
+buildName: Build-1
